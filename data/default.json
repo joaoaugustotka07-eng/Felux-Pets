@@ -109,9 +109,9 @@
         }
       ],
       "page": {
-        "chip": "Máxima eliminação de odor",
+        "chip": "Mais rendimento",
         "statement": "Para todo gato. Até aquele que finge que não liga.",
-        "description": "A FELUX Grãos Finos não deixa cheiro e oferece o máximo da eliminação do odor de urina, com melhor absorção e rendimento. Feita de planta, tem baixíssima poeira e é indicada por médicos veterinários.",
+        "description": "A FELUX Grãos Finos tem textura macia, parecida com a areia natural, que a maioria dos gatos prefere. O grão fino envolve o xixi por completo e forma um torrão pequeno e firme: você retira só o necessário e a areia rende mais. Como toda a linha FELUX, é feita de planta, não deixa odor e tem baixíssima poeira.",
         "sections": [
           {
             "title": "Fez xixi, tem torrão. Tem torrão, não tem cheiro.",
@@ -175,7 +175,7 @@
       },
       "color": "#3B193A",
       "cardImage": "assets/photos/graos-finos.webp",
-      "tagline": "Não deixa cheiro: máximo da eliminação do odor, com melhor absorção e rendimento.",
+      "tagline": "Textura de areia fina, a preferida dos gatos. Torrão pequeno e firme, que rende mais.",
       "category": "areia"
     },
     {
@@ -208,7 +208,7 @@
       "page": {
         "chip": "Mínimo rastro",
         "statement": "Para todo gato. Até aquele que finge que não liga.",
-        "description": "A FELUX Grãos Médios não faz sujeira e promove a eliminação do odor de urina com mínimo rastro. Feita de planta, tem baixíssima poeira e é indicada por médicos veterinários.",
+        "description": "A FELUX Grãos Médios tem grão maior e mais pesado, que não gruda nas patas nem no pelo e fica dentro da caixa. É a escolha para quem quer o chão sempre limpo, para gatos de pelo longo e para caixas sem tampa. Forma torrão firme, não deixa odor e tem baixíssima poeira, como toda a linha FELUX.",
         "sections": [
           {
             "title": "Grãos médios, máxima tranquilidade",
@@ -272,7 +272,7 @@
       },
       "color": "#55A51B",
       "cardImage": "assets/photos/graos-medios.webp",
-      "tagline": "Não faz sujeira: elimina o odor de urina com mínimo rastro.",
+      "tagline": "Grão maior e mais pesado, que fica na caixa e não gruda nas patas. Mínimo rastro pela casa.",
       "category": "areia"
     },
     {
@@ -305,9 +305,9 @@
         }
       ],
       "page": {
-        "chip": "Equilíbrio perfeito",
+        "chip": "Equilíbrio",
         "statement": "Para todo gato. Até aquele que finge que não liga.",
-        "description": "A FELUX Grãos Mistos representa o equilíbrio entre controle de rastro e eliminação do odor de urina. Feita de planta, tem baixíssima poeira e é indicada por médicos veterinários.",
+        "description": "A FELUX Grãos Mistos junta grãos finos e médios: os finos fecham o torrão firme e rendem mais, os médios deixam menos rastro pela casa. É a mais versátil da linha, boa para casas com mais de um gato e para quem está trocando de areia. Não deixa odor e tem baixíssima poeira, como toda a linha FELUX.",
         "sections": [
           {
             "title": "O equilíbrio perfeito",
@@ -371,7 +371,7 @@
       },
       "color": "#1F2756",
       "cardImage": "assets/photos/graos-mistos.webp",
-      "tagline": "O equilíbrio entre controle de rastro e eliminação do odor de urina.",
+      "tagline": "O rendimento do grão fino com o baixo rastro do grão médio, na mesma areia.",
       "category": "areia"
     },
     {

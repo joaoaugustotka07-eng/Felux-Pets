@@ -209,6 +209,7 @@ function readData() {
   d.products.forEach(p => {
     p.bullets = (p.bullets || []).map(fix);
     const pg = p.page; if (!pg) return;
+    p.tagline = fix(p.tagline);
     pg.chip = fix(pg.chip); pg.description = fix(pg.description);
     if (/tapete anti-rastro/i.test(pg.tip || '')) pg.tip = '';
     // a linha é comunicada como "base de planta": tira a escolha de matéria-prima dos textos padrão antigos
